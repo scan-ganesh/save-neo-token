@@ -1,0 +1,15 @@
+[project]
+name = "function-save-neo-token"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "functions-framework==3.*",
+    "google-cloud-secret-manager==2.*",
+    "neo-api-client",
+    "requests==2.*",
+]
+
+[tool.uv.sources]
+neo-api-client = { git = "https://github.com/Kotak-Neo/Kotak-neo-api-v2.git", rev = "v2.0.1" }

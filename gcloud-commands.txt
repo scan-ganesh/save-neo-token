@@ -1,0 +1,1 @@
+gcloud functions deploy save-neo-token --gen2 --runtime=python310 --region=asia-south1 --trigger-http --entry-point=generate_broker_auth --no-allow-unauthenticated
